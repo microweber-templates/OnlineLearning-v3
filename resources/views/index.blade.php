@@ -224,7 +224,7 @@
                         <div class="ol-chip"><s>$ 230.00</s><b>$ 160.00</b></div>
                     </div>
                     <div class="ol-card-copy">
-                        <p class="ol-cat">development</p>
+                        <p class="ol-cat">INFO</p>
                         <h3>Learn Web Design</h3>
                     </div>
                 </article>
@@ -234,7 +234,7 @@
                         <div class="ol-chip"><b>$ 340.00</b></div>
                     </div>
                     <div class="ol-card-copy">
-                        <p class="ol-cat">Microweber</p>
+                        <p class="ol-cat">INFO</p>
                         <h3>Web Development Tips</h3>
                     </div>
                 </article>
@@ -244,7 +244,7 @@
                         <div class="ol-chip"><s>$ 700.00</s><b>$ 640.00</b></div>
                     </div>
                     <div class="ol-card-copy">
-                        <p class="ol-cat">development</p>
+                        <p class="ol-cat">INFO</p>
                         <h3>Latest Web Trends</h3>
                     </div>
                 </article>
@@ -254,7 +254,7 @@
                         <div class="ol-chip"><b>$ 450.00</b></div>
                     </div>
                     <div class="ol-card-copy">
-                        <p class="ol-cat">Microweber</p>
+                        <p class="ol-cat">INFO</p>
                         <h3>Online Learning Steps</h3>
                     </div>
                 </article>
@@ -264,7 +264,7 @@
                         <div class="ol-chip"><s>$ 320.00</s><b>$ 240.00</b></div>
                     </div>
                     <div class="ol-card-copy">
-                        <p class="ol-cat">development</p>
+                        <p class="ol-cat">INFO</p>
                         <h3>Be a Microweber Master</h3>
                     </div>
                 </article>
@@ -274,7 +274,7 @@
                         <div class="ol-chip"><s>$ 840.00</s><b>$ 700.00</b></div>
                     </div>
                     <div class="ol-card-copy">
-                        <p class="ol-cat">Microweber</p>
+                        <p class="ol-cat">INFO</p>
                         <h3>Full Stack Developer</h3>
                     </div>
                 </article>
