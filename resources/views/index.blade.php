@@ -32,6 +32,7 @@
     .ol-svc, .ol-card, .ol-event, .ol-person { background: #fff; border: 1px solid #eee8ff; border-radius: 20px; padding: 22px; }
     .ol-svc img { width: 86px; height: 86px; object-fit: contain; }
     .ol-page h2.ol-svc-h { margin: 10px 0 8px; color: #000; font-size: 22px; font-weight: 600; }
+    .ol-page a.ol-read { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 152px; height: 42px; margin-top: 16px; padding: 7px 37px; border: 2px solid #fff; border-radius: 54px; background: rgb(122, 106, 218); color: #fff; font-size: 16px; font-weight: 400; }
     .ol-page .ol-card h3, .ol-page .ol-event h3, .ol-page .ol-person h3 { margin: 10px 0 8px; color: #241c3a; }
     .ol-why { background: #fff; }
     .ol-why-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: center; }
@@ -54,10 +55,14 @@
     .ol-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
     .ol-courses .ol-wrap { max-width: 1115px; padding: 0; }
     .ol-courses .ol-grid { width: 1080px; max-width: 100%; margin-left: auto; margin-right: auto; }
-    .ol-card { padding: 0; overflow: hidden; border: 0; }
-    .ol-card-photo { position: relative; }
-    .ol-card img { width: 100%; height: 300px; object-fit: cover; display: block; }
-    .ol-bubble { position: absolute; right: 16px; bottom: 16px; display: flex; gap: 8px; align-items: baseline; background: #fff; border-radius: 40px; padding: 8px 14px; }
+    .ol-card { padding: 0; overflow: visible; border: 0; border-radius: 30px; background: rgb(243, 241, 253); }
+    .ol-card-photo { position: relative; border-radius: 30px; }
+    .ol-card img { width: 100%; height: 300px; object-fit: cover; display: block; border-radius: 30px; }
+    .ol-chip { position: absolute; top: -30px; right: -10px; width: 130px; height: 130px; border-radius: 50%; background: rgb(131, 112, 238); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+    .ol-page .ol-chip s { color: #fff; font-size: 10px; font-weight: 400; line-height: 15px; text-decoration: line-through; }
+    .ol-page .ol-chip b { color: #fff; font-size: 20px; font-weight: 700; line-height: 30px; }
+    .ol-filters { display: flex; justify-content: center; flex-wrap: wrap; gap: 16px; margin: 0 0 36px; }
+    .ol-filter { color: #000; font-size: 16px; font-weight: 400; line-height: 29px; }
     .ol-card div.ol-card-copy { padding: 16px 18px 20px; }
     .ol-page .ol-card h3 { margin: 8px 0 0; color: #000; font-size: 20px; font-weight: 700; }
     .ol-page .ol-card p.ol-cat { color: #7a6ada; font-weight: 700; margin: 0; }
@@ -84,7 +89,16 @@
     .ol-split { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
     .ol-contact-art { width: 100%; max-width: 420px; }
     .ol-page h2.ol-contact-h { color: #000; font-size: calc(1.325rem + 0.9vw); font-weight: 700; line-height: 1.2; margin: 0 0 12px; }
-    .ol-offer { display: inline-block; margin-top: 18px; color: #7a6ad8; font-weight: 700; }
+    .ol-page a.ol-offer { display: flex; align-items: center; width: 481px; max-width: 100%; min-height: 131px; margin-top: 24px; background: #fff; border-radius: 25px; color: rgb(122, 106, 218); font-weight: 400; overflow: hidden; }
+    .ol-off { flex: 0 0 76px; width: 76px; align-self: stretch; min-height: 131px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgb(122, 106, 216); color: #fff; border-radius: 15px 60px 60px 15px; text-transform: uppercase; font-size: 16px; line-height: 25px; }
+    .ol-page .ol-off em { color: #fff; font-style: normal; font-size: 28px; font-weight: 600; line-height: 25px; }
+    .ol-offer-copy { display: flex; flex-direction: column; gap: 8px; margin-left: 44px; min-width: 0; }
+    .ol-offer-date { color: rgb(74, 74, 74); font-size: 15px; font-weight: 400; line-height: 23px; text-transform: uppercase; }
+    .ol-page .ol-offer-date em { font-style: normal; font-weight: 600; color: rgb(122, 106, 216); }
+    .ol-offer-line { color: rgb(122, 106, 218); font-size: 22px; font-weight: 600; line-height: 33px; }
+    .ol-page .ol-offer-line em { font-style: normal; font-weight: 600; color: rgb(122, 106, 216); }
+    .ol-offer-go { margin-left: auto; margin-right: 30px; width: 50px; height: 50px; border-radius: 50%; background: rgb(241, 240, 254); position: relative; flex: 0 0 50px; }
+    .ol-offer-go:before { content: ""; position: absolute; width: 8px; height: 8px; border-top: 2px solid rgb(122, 106, 218); border-right: 2px solid rgb(122, 106, 218); transform: rotate(45deg); left: 18px; top: 20px; }
     .ol-form-card { background: #7a6ad8; border-radius: 24px; padding: 28px 22px; }
     .ol-form { display: grid; gap: 10px; margin-top: 0; }
     .ol-form input, .ol-form textarea { font: inherit; border: 1px solid #e4def6; border-radius: 12px; padding: 12px 14px; }
@@ -109,6 +123,9 @@
         .ol-why-grid, .ol-event { grid-template-columns: 1fr; }
         .ol-event img { width: 100%; max-width: 235px; height: 160px; }
         .ol-person img { width: 220px; height: 220px; }
+        .ol-page a.ol-offer { width: 100%; }
+        .ol-offer-copy { margin-left: 16px; }
+        .ol-offer-go { margin-right: 12px; }
     }
     @media (min-width: 1025px) {
         .ol-page h2.ol-courses-h, .ol-page h2.ol-contact-h { font-size: 52px; }
@@ -151,16 +168,19 @@
                 <img src="{{ template_asset('img/layouts/new-templates/service-01.png') }}" alt="">
                 <h2 class="ol-svc-h">Online Degrees</h2>
                 <p>Whenever you need free templates in HTML CSS, you just remember TemplateMo website.</p>
+                <a class="ol-read" href="#courses">Read More</a>
             </article>
             <article class="ol-svc">
                 <img src="{{ template_asset('img/layouts/new-templates/service-02.png') }}" alt="">
                 <h2 class="ol-svc-h">Short Courses</h2>
                 <p>You can browse free templates based on different tags such as digital marketing, etc.</p>
+                <a class="ol-read" href="#courses">Read More</a>
             </article>
             <article class="ol-svc">
                 <img src="{{ template_asset('img/layouts/new-templates/service-03.png') }}" alt="">
                 <h2 class="ol-svc-h">Web Experts</h2>
                 <p>You can start learning HTML CSS by modifying free templates from our website too.</p>
+                <a class="ol-read" href="#courses">Read More</a>
             </article>
         </div>
     </section>
@@ -191,65 +211,71 @@
                 <p class="ol-kicker">LATEST COURSES</p>
                 <h2 class="ol-courses-h">Latest Courses</h2>
             </div>
+            <div class="ol-filters">
+                <span class="ol-filter">SHOW ALL</span>
+                <span class="ol-filter">WEB DESIGN</span>
+                <span class="ol-filter">DEVELOPMENT</span>
+                <span class="ol-filter">MICROWEBER</span>
+            </div>
             <div class="ol-grid">
                 <article class="ol-card">
                     <div class="ol-card-photo">
-                        <img src="{{ template_asset('img/layouts/new-templates/course-01.jpg') }}" alt="Web Design course">
-                        <div class="ol-bubble"><b>$ 160.00</b><s>$ 230.00</s></div>
+                        <img src="{{ template_asset('img/layouts/new-templates/course-learn.webp') }}" alt="A person at an iMac">
+                        <div class="ol-chip"><s>$ 230.00</s><b>$ 160.00</b></div>
                     </div>
                     <div class="ol-card-copy">
                         <p class="ol-cat">development</p>
-                        <h3>Web Design</h3>
-                    </div>
-                </article>
-                <article class="ol-card">
-                    <div class="ol-card-photo">
-                        <img src="{{ template_asset('img/layouts/new-templates/course-02.jpg') }}" alt="Learn Web Design">
-                        <div class="ol-bubble"><b>$ 340.00</b></div>
-                    </div>
-                    <div class="ol-card-copy">
-                        <p class="ol-cat">Microweber</p>
                         <h3>Learn Web Design</h3>
                     </div>
                 </article>
                 <article class="ol-card">
                     <div class="ol-card-photo">
-                        <img src="{{ template_asset('img/layouts/new-templates/course-03.jpg') }}" alt="Web Development Tips">
-                        <div class="ol-bubble"><b>$ 640.00</b><s>$ 700.00</s></div>
+                        <img src="{{ template_asset('img/layouts/new-templates/course-tips.webp') }}" alt="A laptop with code">
+                        <div class="ol-chip"><b>$ 340.00</b></div>
                     </div>
                     <div class="ol-card-copy">
-                        <p class="ol-cat">development</p>
+                        <p class="ol-cat">Microweber</p>
                         <h3>Web Development Tips</h3>
                     </div>
                 </article>
                 <article class="ol-card">
                     <div class="ol-card-photo">
-                        <img src="{{ template_asset('img/layouts/new-templates/course-04.jpg') }}" alt="Latest Web Trends">
-                        <div class="ol-bubble"><b>$ 450.00</b></div>
+                        <img src="{{ template_asset('img/layouts/new-templates/course-trends.webp') }}" alt="A classroom seen from the back">
+                        <div class="ol-chip"><s>$ 700.00</s><b>$ 640.00</b></div>
                     </div>
                     <div class="ol-card-copy">
-                        <p class="ol-cat">Microweber</p>
+                        <p class="ol-cat">development</p>
                         <h3>Latest Web Trends</h3>
                     </div>
                 </article>
                 <article class="ol-card">
                     <div class="ol-card-photo">
-                        <img src="{{ template_asset('img/layouts/new-templates/course-05.jpg') }}" alt="Online Learning Steps">
-                        <div class="ol-bubble"><b>$ 240.00</b><s>$ 320.00</s></div>
+                        <img src="{{ template_asset('img/layouts/new-templates/course-steps.webp') }}" alt="A laptop on a video call">
+                        <div class="ol-chip"><b>$ 450.00</b></div>
                     </div>
                     <div class="ol-card-copy">
-                        <p class="ol-cat">development</p>
+                        <p class="ol-cat">Microweber</p>
                         <h3>Online Learning Steps</h3>
                     </div>
                 </article>
                 <article class="ol-card">
                     <div class="ol-card-photo">
-                        <img src="{{ template_asset('img/layouts/new-templates/course-06.jpg') }}" alt="Be a Microweber Master">
-                        <div class="ol-bubble"><b>$ 700.00</b><s>$ 840.00</s></div>
+                        <img src="{{ template_asset('img/layouts/new-templates/course-master.webp') }}" alt="A man at two monitors">
+                        <div class="ol-chip"><s>$ 320.00</s><b>$ 240.00</b></div>
+                    </div>
+                    <div class="ol-card-copy">
+                        <p class="ol-cat">development</p>
+                        <h3>Be a Microweber Master</h3>
+                    </div>
+                </article>
+                <article class="ol-card">
+                    <div class="ol-card-photo">
+                        <img src="{{ template_asset('img/layouts/new-templates/course-stack.webp') }}" alt="A woman in headphones">
+                        <div class="ol-chip"><s>$ 840.00</s><b>$ 700.00</b></div>
                     </div>
                     <div class="ol-card-copy">
                         <p class="ol-cat">Microweber</p>
-                        <h3>Be a Microweber Master</h3>
+                        <h3>Full Stack Developer</h3>
                     </div>
                 </article>
             </div>
@@ -343,7 +369,14 @@
                 <p class="ol-kicker">CONTACT US</p>
                 <h2 class="ol-contact-h">Feel free to contact us anytime</h2>
                 <p>Thank you for choosing our templates. We provide you best CSS templates at absolutely 100% free of charge. You may support us by sharing our website to your friends.</p>
-                <a class="ol-offer" href="#courses">Special Offer 50% OFF</a>
+                <a class="ol-offer" href="#courses">
+                    <span class="ol-off">OFF<em>50%</em></span>
+                    <span class="ol-offer-copy">
+                        <span class="ol-offer-date">VALIDE: <em>24 APRIL 2036</em></span>
+                        <span class="ol-offer-line">Special Offer <em>50%</em> OFF!</span>
+                    </span>
+                    <span class="ol-offer-go" aria-hidden="true"></span>
+                </a>
             </div>
             <form class="ol-form ol-form-card" action="#contact">
                 <input type="text" name="name" placeholder="Your name" aria-label="Your name">
