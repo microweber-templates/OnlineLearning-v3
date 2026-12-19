@@ -65,7 +65,8 @@
     .ol-filter { color: #000; font-size: 16px; font-weight: 400; line-height: 29px; }
     .ol-card div.ol-card-copy { padding: 16px 18px 20px; }
     .ol-page .ol-card h3 { margin: 8px 0 0; color: #000; font-size: 20px; font-weight: 700; }
-    .ol-page .ol-card p.ol-cat { color: #7a6ada; font-weight: 700; margin: 0; }
+    .ol-page .ol-card p.ol-cat { display: inline-block; color: rgb(122, 106, 218); font-size: 9.75px; font-weight: 500; line-height: 16px; margin: 0; text-transform: uppercase; }
+    .ol-pill { position: absolute; top: 25px; left: 25px; padding: 7px 15px; border-radius: 30px; background: rgb(243, 241, 253); color: rgb(131, 112, 238); font-size: 12px; font-weight: 700; line-height: 18px; text-transform: uppercase; }
     .ol-price { display: flex; gap: 10px; align-items: baseline; }
     .ol-page .ol-price b { color: #3d348b; font-size: 20px; }
     .ol-page .ol-price s { color: #8a849c; }
@@ -221,6 +222,7 @@
                 <article class="ol-card">
                     <div class="ol-card-photo">
                         <img src="{{ template_asset('img/layouts/new-templates/course-learn.webp') }}" alt="A person at an iMac">
+                        <span class="ol-pill">DEVELOPMENT</span>
                         <div class="ol-chip"><s>$ 230.00</s><b>$ 160.00</b></div>
                     </div>
                     <div class="ol-card-copy">
@@ -231,6 +233,7 @@
                 <article class="ol-card">
                     <div class="ol-card-photo">
                         <img src="{{ template_asset('img/layouts/new-templates/course-tips.webp') }}" alt="A laptop with code">
+                        <span class="ol-pill">MICROWEBER</span>
                         <div class="ol-chip"><b>$ 340.00</b></div>
                     </div>
                     <div class="ol-card-copy">
