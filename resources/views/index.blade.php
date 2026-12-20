@@ -128,6 +128,11 @@
         .ol-offer-copy { margin-left: 16px; }
         .ol-offer-go { margin-right: 12px; }
     }
+    @media (max-width: 1240px) {
+        .ol-courses .ol-wrap { padding-left: 24px; padding-right: 24px; box-sizing: border-box; }
+        .ol-courses .ol-grid { width: 100%; max-width: 100%; }
+        .ol-chip { right: 4px; }
+    }
     @media (min-width: 1025px) {
         .ol-page h2.ol-courses-h, .ol-page h2.ol-contact-h { font-size: 52px; }
         .ol-contact .ol-wrap { max-width: none; width: 100%; padding: 0 24px 0 111px; }
