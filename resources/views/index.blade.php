@@ -132,6 +132,23 @@
         .ol-page h2.ol-courses-h, .ol-page h2.ol-contact-h { font-size: 52px; }
         .ol-contact .ol-wrap { max-width: none; width: 100%; padding: 0 24px 0 111px; }
     }
+/* mw-menu-close */
+#ol-menu:checked ~ .ol-toggle { position: relative; }
+#ol-menu:checked ~ .ol-toggle span { visibility: hidden; }
+#ol-menu:checked ~ .ol-toggle::before {
+    content: "\00d7";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 34px;
+    line-height: 1;
+    font-weight: 300;
+    pointer-events: none;
+}
+
 </style>
 @endsection
 
@@ -394,6 +411,35 @@
         <p>&copy; All Rights Reserved.</p>
     </footer>
 </div>
+<script>
+/* mw-menu-close */
+(function () {
+    var input = document.getElementById('ol-menu');
+    var root = document.querySelector('.ol-header');
+    var nav = document.querySelector('.ol-nav');
+    if (!input || !root || !nav) return;
+    var label = root.querySelector('label[for="ol-menu"]');
+    function closeMenu() {
+        input.checked = false;
+        if (label) label.setAttribute('aria-label', 'Menu');
+    }
+    root.addEventListener('click', function (event) {
+        if (event.target.closest('a')) closeMenu();
+    });
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') closeMenu();
+    });
+    document.addEventListener('click', function (event) {
+        if (!input.checked) return;
+        if (root.contains(event.target)) return;
+        closeMenu();
+    });
+    input.addEventListener('change', function () {
+        if (label) label.setAttribute('aria-label', input.checked ? 'Close menu' : 'Menu');
+    });
+})();
+</script>
+
 @endsection
 
 
