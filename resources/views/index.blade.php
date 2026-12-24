@@ -158,6 +158,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 <div class="ol-page">
     <header class="ol-header navigation-holder header-background" id="top">
         <a class="ol-mark" href="{{ site_url() }}">LEARNING</a>
@@ -445,6 +446,7 @@
 })();
 </script>
 
+</div>
 @endsection
 
 
