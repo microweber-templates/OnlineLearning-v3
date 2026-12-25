@@ -179,7 +179,7 @@
         <div class="ol-hero-card" style="background-image: url('{{ template_asset('img/layouts/new-templates/oycl7y4y0bk-1600.jpg') }}')">
             <div class="ol-hero-copy">
                 <h3>With Online Learning Everything is Easier</h3>
-                <p>A short description of this slide here.</p>
+                <p>Flexible courses, expert mentors and a certificate at the end.</p>
                 <a class="ol-demo" href="#contact">Request Demo</a>
             </div>
         </div>
@@ -191,19 +191,19 @@
             <article class="ol-svc">
                 <img src="{{ template_asset('img/layouts/new-templates/service-01.png') }}" alt="">
                 <h2 class="ol-svc-h">Online Degrees</h2>
-                <p>Whenever you need free templates in HTML CSS, you just remember TemplateMo website.</p>
+                <p>Earn a recognised qualification entirely online, studying at your own pace.</p>
                 <a class="ol-read" href="#courses">Read More</a>
             </article>
             <article class="ol-svc">
                 <img src="{{ template_asset('img/layouts/new-templates/service-02.png') }}" alt="">
                 <h2 class="ol-svc-h">Short Courses</h2>
-                <p>You can browse free templates based on different tags such as digital marketing, etc.</p>
+                <p>Focused courses you can finish in weeks, from digital marketing to design.</p>
                 <a class="ol-read" href="#courses">Read More</a>
             </article>
             <article class="ol-svc">
                 <img src="{{ template_asset('img/layouts/new-templates/service-03.png') }}" alt="">
                 <h2 class="ol-svc-h">Web Experts</h2>
-                <p>You can start learning HTML CSS by modifying free templates from our website too.</p>
+                <p>Learn from experienced instructors who build for the web every day.</p>
                 <a class="ol-read" href="#courses">Read More</a>
             </article>
         </div>
@@ -223,7 +223,7 @@
             <div class="ol-why-copy">
                 <p class="ol-why-kicker">ABOUT US</p>
                 <h4>What make us the best academy online?</h4>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravid risus commodo.</p>
+                <p>Practical courses built by working professionals, flexible schedules that fit around your life, and mentors who answer every question.</p>
                 <a class="ol-more" href="#contact">Discover More</a>
             </div>
         </div>
@@ -324,19 +324,19 @@
                     <img src="{{ template_asset('img/layouts/new-templates/member-01.jpg') }}" alt="Beverly A Richardson">
                     <p class="ol-role">Creator</p>
                     <h3>Beverly A Richardson</h3>
-                    <p>Pop culture specialist. Evil tv practitioner. Friend of animals everywhere. Creator.</p>
+                    <p>Senior web designer with fifteen years of studio and teaching experience.</p>
                 </article>
                 <article class="ol-person">
                     <img src="{{ template_asset('img/layouts/new-templates/member-02.jpg') }}" alt="Margaret J Otero">
                     <p class="ol-role">Game Designer</p>
                     <h3>Margaret J Otero</h3>
-                    <p>Gamer. Incurable twitter buff. Communicator. Zombie nerd. Devoted student.</p>
+                    <p>Front-end developer and mentor who loves turning beginners into builders.</p>
                 </article>
                 <article class="ol-person">
                     <img src="{{ template_asset('img/layouts/new-templates/member-03.jpg') }}" alt="Maryln E Walker">
                     <p class="ol-role">Social Media Ninja</p>
                     <h3>Maryln E Walker</h3>
-                    <p>Gamer. Music maven. Hardcore social media ninja. Reader. Beer buff.</p>
+                    <p>Digital marketing lead helping students grow real audiences.</p>
                 </article>
             </div>
         </div>
@@ -346,12 +346,12 @@
             <p class="ol-kicker">TESTIMONIALS</p>
             <h3>What they say about us?</h3>
             <div class="ol-quote">
-                <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                <p>The web design course took me from complete beginner to building my first client site in ten weeks. The mentor feedback was invaluable.</p>
                 <div class="ol-quote-author">
                     <img src="{{ template_asset('img/layouts/new-templates/member-04.jpg') }}" alt="">
                     <div>
-                        <span>Creator</span>
-                        <h4>Wilma Hover</h4>
+                        <span>Web Design graduate</span>
+                        <h4>Hannah Reid</h4>
                     </div>
                 </div>
             </div>
@@ -394,7 +394,7 @@
             <div>
                 <p class="ol-kicker">CONTACT US</p>
                 <h2 class="ol-contact-h">Feel free to contact us anytime</h2>
-                <p>Thank you for choosing our templates. We provide you best CSS templates at absolutely 100% free of charge. You may support us by sharing our website to your friends.</p>
+                <p>Have a question about a course or your enrolment? Send us a message and our team will get back to you within one working day.</p>
                 <a class="ol-offer" href="#courses">
                     <span class="ol-off">OFF<em>50%</em></span>
                     <span class="ol-offer-copy">
